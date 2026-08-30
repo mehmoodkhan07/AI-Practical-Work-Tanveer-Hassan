@@ -1,0 +1,10 @@
+[project]
+name = "problem-1-first-agent"
+version = "0.1.0"
+description = "Problem 1 First Agent for Tanveer Hassan (CSC-22F-142)"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "openai-agents>=0.22.0",
+    "python-dotenv>=1.2.3",
+]

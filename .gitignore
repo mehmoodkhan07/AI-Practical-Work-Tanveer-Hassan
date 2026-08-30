@@ -1,0 +1,26 @@
+# Environment variables & secrets
+.env
+*.env
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+build/
+
+# Chainlit files
+.chainlit/
+chainlit.md
+
+# IDE files
+.vscode/
+.idea/
